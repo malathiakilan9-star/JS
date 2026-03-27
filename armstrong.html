@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Armstrong Number</title>
+</head>
+<body>
+    <center>
+<script>
+document.write("<h1>Armstrong Number</h1>" + "<br>")
+let num=prompt("enter the number");
+let original = num;
+let sum =0;
+let digits = num.length;
+while(num>0){
+    let rem =num %10;
+    sum +=rem **digits;
+    num = Math.floor(num/10);
+    }
+    if (sum == original){
+      document.write("it is an Armstrong Number");
+            }
+            else{
+            document.write("its Not a Armstrong Number");
+            }
+</script>
+    </center>
+</body>
+
+</html>

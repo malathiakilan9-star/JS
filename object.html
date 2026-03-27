@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>OBJECT</title>
+</head>
+<body>
+    <script>
+    const person =
+    {
+        name: "Mehar",
+        age: 27,
+        city: "Bangolre"
+    };
+    // Accessing Obect value
+    document.write(person.name +"<br>");
+     document.write(person ["city"]+"<br>");
+    //  Adding
+ person.job="developer";
+ person.age=27;
+ for(let key in person){
+     document.writeln(key +":"+person[key]+"<br>");
+ }  
+//  sread with Array
+document.write("Spread Array"+"<br>")
+const arr1 =[1,2,3,4,5,];
+const arr2 =[6,7,8,9];
+const all=[...arr1,...arr2];
+document.write(all);
+// Spread with object
+const user={name:"Mehar",age:27};
+const details={city:"bangolre",course:"MERN"};
+const full={...user,...details};
+document.write("<br>"+ full);
+// copy object(norefernce)
+const copyuser={...user};
+copyuser.age=30;
+document.write("<br>"+ user.age);
+
+    </script>
+</body>
+</html>
